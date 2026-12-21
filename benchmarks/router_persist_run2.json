@@ -1,0 +1,70 @@
+{
+  "ok": true,
+  "model": "C:\\Users\\eason\\.ollama\\models\\blobs\\sha256-dde5aa3fc5ffc17176b5e8bdc82f587b24b2678c6c66101bf7da77af9f7ccdff",
+  "threads": 4,
+  "n_predict": 128,
+  "repetitions": 2,
+  "results": {
+    "prose": {
+      "route": "baseline",
+      "routes_seen": [
+        "baseline",
+        "baseline"
+      ],
+      "predicted_tps_median": 14.215,
+      "predicted_tps_runs": [
+        13.975,
+        14.455
+      ],
+      "draft_n_total": 0,
+      "draft_n_accepted_total": 0,
+      "acceptance_rate": 0.0
+    },
+    "code": {
+      "route": "baseline",
+      "routes_seen": [
+        "baseline",
+        "baseline"
+      ],
+      "predicted_tps_median": 14.185,
+      "predicted_tps_runs": [
+        14.163,
+        14.207
+      ],
+      "draft_n_total": 0,
+      "draft_n_accepted_total": 0,
+      "acceptance_rate": 0.0
+    },
+    "repetitive": {
+      "route": "ngram-spec",
+      "routes_seen": [
+        "ngram-spec",
+        "ngram-spec"
+      ],
+      "predicted_tps_median": 27.28,
+      "predicted_tps_runs": [
+        28.204,
+        26.357
+      ],
+      "draft_n_total": 196,
+      "draft_n_accepted_total": 196,
+      "acceptance_rate": 1.0
+    },
+    "_tracker": {
+      "stats": {
+        "code": {
+          "draft_n": 102,
+          "accepted": 34,
+          "samples": 2
+        },
+        "repeat": {
+          "draft_n": 490,
+          "accepted": 490,
+          "samples": 5
+        }
+      },
+      "min_acceptance": 0.5,
+      "min_samples": 2
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "ok": true,
+  "model": "qwen2.5:0.5b",
+  "repetitions": 5,
+  "num_predict": 64,
+  "num_ctx": 2048,
+  "measured": true,
+  "total_wall_seconds": 5.327,
+  "decode_tokens_per_sec": {
+    "runs": 5,
+    "median": 63.01,
+    "mean": 62.522,
+    "min": 60.82,
+    "max": 63.71,
+    "stdev": 1.146
+  },
+  "prefill_tokens_per_sec": {
+    "runs": 5,
+    "median": 2951.63,
+    "mean": 2956.104,
+    "min": 2833.84,
+    "max": 3087.78,
+    "stdev": 81.425
+  },
+  "runs": [
+    {
+      "run": 1,
+      "decode_tokens_per_sec": 60.82,
+      "prefill_tokens_per_sec": 2833.84,
+      "tokens_generated": 64,
+      "prompt_tokens": 49,
+      "decode_seconds": 1.052,
+      "load_seconds": 0.008,
+      "wall_seconds": 1.102
+    },
+    {
+      "run": 2,
+      "decode_tokens_per_sec": 63.71,
+      "prefill_tokens_per_sec": 2933.25,
+      "tokens_generated": 64,
+      "prompt_tokens": 49,
+      "decode_seconds": 1.004,
+      "load_seconds": 0.007,
+      "wall_seconds": 1.056
+    },
+    {
+      "run": 3,
+      "decode_tokens_per_sec": 61.53,
+      "prefill_tokens_per_sec": 2951.63,
+      "tokens_generated": 64,
+      "prompt_tokens": 49,
+      "decode_seconds": 1.04,
+      "load_seconds": 0.007,
+      "wall_seconds": 1.071
+    },
+    {
+      "run": 4,
+      "decode_tokens_per_sec": 63.54,
+      "prefill_tokens_per_sec": 2974.02,
+      "tokens_generated": 64,
+      "prompt_tokens": 49,
+      "decode_seconds": 1.007,
+      "load_seconds": 0.006,
+      "wall_seconds": 1.036
+    },
+    {
+      "run": 5,
+      "decode_tokens_per_sec": 63.01,
+      "prefill_tokens_per_sec": 3087.78,
+      "tokens_generated": 64,
+      "prompt_tokens": 49,
+      "decode_seconds": 1.016,
+      "load_seconds": 0.006,
+      "wall_seconds": 1.062
+    }
+  ]
+}

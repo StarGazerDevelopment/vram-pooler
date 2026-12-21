@@ -1,0 +1,77 @@
+{
+  "ok": true,
+  "model": "smollm2:135m",
+  "repetitions": 5,
+  "num_predict": 64,
+  "num_ctx": 2048,
+  "measured": true,
+  "total_wall_seconds": 3.544,
+  "decode_tokens_per_sec": {
+    "runs": 5,
+    "median": 98.25,
+    "mean": 95.506,
+    "min": 88.42,
+    "max": 98.62,
+    "stdev": 3.983
+  },
+  "prefill_tokens_per_sec": {
+    "runs": 5,
+    "median": 4345.13,
+    "mean": 4377.708,
+    "min": 3843.44,
+    "max": 4861.59,
+    "stdev": 380.939
+  },
+  "runs": [
+    {
+      "run": 1,
+      "decode_tokens_per_sec": 88.42,
+      "prefill_tokens_per_sec": 3843.44,
+      "tokens_generated": 64,
+      "prompt_tokens": 49,
+      "decode_seconds": 0.724,
+      "load_seconds": 0.015,
+      "wall_seconds": 0.76
+    },
+    {
+      "run": 2,
+      "decode_tokens_per_sec": 93.76,
+      "prefill_tokens_per_sec": 4101.79,
+      "tokens_generated": 64,
+      "prompt_tokens": 49,
+      "decode_seconds": 0.683,
+      "load_seconds": 0.008,
+      "wall_seconds": 0.733
+    },
+    {
+      "run": 3,
+      "decode_tokens_per_sec": 98.62,
+      "prefill_tokens_per_sec": 4861.59,
+      "tokens_generated": 64,
+      "prompt_tokens": 49,
+      "decode_seconds": 0.649,
+      "load_seconds": 0.005,
+      "wall_seconds": 0.671
+    },
+    {
+      "run": 4,
+      "decode_tokens_per_sec": 98.48,
+      "prefill_tokens_per_sec": 4736.59,
+      "tokens_generated": 64,
+      "prompt_tokens": 49,
+      "decode_seconds": 0.65,
+      "load_seconds": 0.006,
+      "wall_seconds": 0.693
+    },
+    {
+      "run": 5,
+      "decode_tokens_per_sec": 98.25,
+      "prefill_tokens_per_sec": 4345.13,
+      "tokens_generated": 64,
+      "prompt_tokens": 49,
+      "decode_seconds": 0.651,
+      "load_seconds": 0.006,
+      "wall_seconds": 0.687
+    }
+  ]
+}

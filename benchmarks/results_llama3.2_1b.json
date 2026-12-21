@@ -1,0 +1,77 @@
+{
+  "ok": true,
+  "model": "llama3.2:1b",
+  "repetitions": 5,
+  "num_predict": 64,
+  "num_ctx": 2048,
+  "measured": true,
+  "total_wall_seconds": 14.525,
+  "decode_tokens_per_sec": {
+    "runs": 5,
+    "median": 22.78,
+    "mean": 22.564,
+    "min": 21.63,
+    "max": 23.21,
+    "stdev": 0.576
+  },
+  "prefill_tokens_per_sec": {
+    "runs": 5,
+    "median": 988.9,
+    "mean": 983.584,
+    "min": 910.01,
+    "max": 1054.09,
+    "stdev": 62.715
+  },
+  "runs": [
+    {
+      "run": 1,
+      "decode_tokens_per_sec": 21.63,
+      "prefill_tokens_per_sec": 1050.47,
+      "tokens_generated": 64,
+      "prompt_tokens": 45,
+      "decode_seconds": 2.959,
+      "load_seconds": 0.006,
+      "wall_seconds": 3.041
+    },
+    {
+      "run": 2,
+      "decode_tokens_per_sec": 22.78,
+      "prefill_tokens_per_sec": 914.45,
+      "tokens_generated": 64,
+      "prompt_tokens": 45,
+      "decode_seconds": 2.809,
+      "load_seconds": 0.01,
+      "wall_seconds": 2.878
+    },
+    {
+      "run": 3,
+      "decode_tokens_per_sec": 23.21,
+      "prefill_tokens_per_sec": 910.01,
+      "tokens_generated": 64,
+      "prompt_tokens": 45,
+      "decode_seconds": 2.757,
+      "load_seconds": 0.006,
+      "wall_seconds": 2.821
+    },
+    {
+      "run": 4,
+      "decode_tokens_per_sec": 22.2,
+      "prefill_tokens_per_sec": 1054.09,
+      "tokens_generated": 64,
+      "prompt_tokens": 45,
+      "decode_seconds": 2.883,
+      "load_seconds": 0.008,
+      "wall_seconds": 2.942
+    },
+    {
+      "run": 5,
+      "decode_tokens_per_sec": 23.0,
+      "prefill_tokens_per_sec": 988.9,
+      "tokens_generated": 64,
+      "prompt_tokens": 45,
+      "decode_seconds": 2.783,
+      "load_seconds": 0.008,
+      "wall_seconds": 2.843
+    }
+  ]
+}

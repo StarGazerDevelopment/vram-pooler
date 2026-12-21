@@ -1,0 +1,17 @@
+{
+  "min_acceptance": 0.5,
+  "min_samples": 2,
+  "stats": {
+    "code": {
+      "accepted": 34,
+      "draft_n": 102,
+      "samples": 2
+    },
+    "repeat": {
+      "accepted": 490,
+      "draft_n": 490,
+      "samples": 5
+    }
+  },
+  "version": 1
+}

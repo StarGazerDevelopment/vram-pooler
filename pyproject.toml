@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vram-pooler"
+version = "3.10.0"
+description = "Universal Cross-Vendor VRAM Pooling and AI Memory Orchestration"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = [
+    "psutil>=5.9.0",
+    "click>=8.0.0",
+    "rich>=10.0.0",
+    "numpy>=1.20.0"
+]
+
+[project.scripts]
+vram-pooler = "vram_pooler.cli:main"

@@ -1,0 +1,57 @@
+{
+  "ok": true,
+  "model": "llama3.2:3b",
+  "repetitions": 3,
+  "num_predict": 64,
+  "num_ctx": 2048,
+  "measured": true,
+  "total_wall_seconds": 14.222,
+  "decode_tokens_per_sec": {
+    "runs": 3,
+    "median": 13.82,
+    "mean": 13.807,
+    "min": 13.63,
+    "max": 13.97,
+    "stdev": 0.139
+  },
+  "prefill_tokens_per_sec": {
+    "runs": 3,
+    "median": 567.49,
+    "mean": 524.663,
+    "min": 428.93,
+    "max": 577.57,
+    "stdev": 67.819
+  },
+  "runs": [
+    {
+      "run": 1,
+      "decode_tokens_per_sec": 13.82,
+      "prefill_tokens_per_sec": 428.93,
+      "tokens_generated": 64,
+      "prompt_tokens": 45,
+      "decode_seconds": 4.63,
+      "load_seconds": 0.01,
+      "wall_seconds": 4.752
+    },
+    {
+      "run": 2,
+      "decode_tokens_per_sec": 13.97,
+      "prefill_tokens_per_sec": 567.49,
+      "tokens_generated": 64,
+      "prompt_tokens": 45,
+      "decode_seconds": 4.58,
+      "load_seconds": 0.01,
+      "wall_seconds": 4.68
+    },
+    {
+      "run": 3,
+      "decode_tokens_per_sec": 13.63,
+      "prefill_tokens_per_sec": 577.57,
+      "tokens_generated": 64,
+      "prompt_tokens": 45,
+      "decode_seconds": 4.696,
+      "load_seconds": 0.009,
+      "wall_seconds": 4.79
+    }
+  ]
+}

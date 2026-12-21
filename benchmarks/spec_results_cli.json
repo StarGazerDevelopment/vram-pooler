@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "model": "C:\\Users\\eason\\.ollama\\models\\blobs\\sha256-dde5aa3fc5ffc17176b5e8bdc82f587b24b2678c6c66101bf7da77af9f7ccdff",
+  "server": "C:\\Users\\eason\\OneDrive\\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\\Code stuff\\tools\\llama.cpp\\llama-server.exe",
+  "threads": 4,
+  "n_predict": 128,
+  "results": {
+    "baseline": {
+      "ok": true,
+      "mode": "none",
+      "results": {
+        "prose": {
+          "predicted_tps_median": 13.415,
+          "predicted_tps_runs": [
+            13.415
+          ],
+          "acceptance_rate_median": 0.0,
+          "draft_n_total": 0,
+          "draft_n_accepted_total": 0
+        },
+        "code": {
+          "predicted_tps_median": 13.641,
+          "predicted_tps_runs": [
+            13.641
+          ],
+          "acceptance_rate_median": 0.0,
+          "draft_n_total": 0,
+          "draft_n_accepted_total": 0
+        },
+        "repetitive": {
+          "predicted_tps_median": 12.229,
+          "predicted_tps_runs": [
+            12.229
+          ],
+          "acceptance_rate_median": 0.0,
+          "draft_n_total": 0,
+          "draft_n_accepted_total": 0
+        }
+      }
+    },
+    "ngram-simple": {
+      "ok": true,
+      "mode": "ngram-simple",
+      "results": {
+        "prose": {
+          "predicted_tps_median": 12.221,
+          "predicted_tps_runs": [
+            12.221
+          ],
+          "acceptance_rate_median": 0.054,
+          "draft_n_total": 56,
+          "draft_n_accepted_total": 3
+        },
+        "code": {
+          "predicted_tps_median": 13.714,
+          "predicted_tps_runs": [
+            13.714
+          ],
+          "acceptance_rate_median": 0.333,
+          "draft_n_total": 51,
+          "draft_n_accepted_total": 17
+        },
+        "repetitive": {
+          "predicted_tps_median": 27.817,
+          "predicted_tps_runs": [
+            27.817
+          ],
+          "acceptance_rate_median": 1.0,
+          "draft_n_total": 98,
+          "draft_n_accepted_total": 98
+        }
+      }
+    }
+  },
+  "speedups_vs_baseline": {
+    "ngram-simple": {
+      "prose": 0.911,
+      "code": 1.005,
+      "repetitive": 2.275
+    }
+  }
+}

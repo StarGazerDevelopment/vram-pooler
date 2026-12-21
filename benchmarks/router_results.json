@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "model": "C:\\Users\\eason\\.ollama\\models\\blobs\\sha256-dde5aa3fc5ffc17176b5e8bdc82f587b24b2678c6c66101bf7da77af9f7ccdff",
+  "threads": 4,
+  "n_predict": 128,
+  "repetitions": 2,
+  "results": {
+    "prose": {
+      "route": "baseline",
+      "predicted_tps_median": 13.879,
+      "predicted_tps_runs": [
+        13.771,
+        13.986
+      ],
+      "draft_n_total": 0,
+      "draft_n_accepted_total": 0,
+      "acceptance_rate": 0.0
+    },
+    "code": {
+      "route": "ngram-spec",
+      "predicted_tps_median": 13.341,
+      "predicted_tps_runs": [
+        13.339,
+        13.343
+      ],
+      "draft_n_total": 102,
+      "draft_n_accepted_total": 34,
+      "acceptance_rate": 0.333
+    },
+    "repetitive": {
+      "route": "ngram-spec",
+      "predicted_tps_median": 26.731,
+      "predicted_tps_runs": [
+        25.985,
+        27.477
+      ],
+      "draft_n_total": 196,
+      "draft_n_accepted_total": 196,
+      "acceptance_rate": 1.0
+    }
+  }
+}
